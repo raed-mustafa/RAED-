@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>معرض رائد</title>
+  <link rel="stylesheet" href="./assets/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1>معرض رائد</h1>
+      <p>بغداد - باب الشرقي - عمارة الياسين - الطابق الثاني</p>
+    </div>
+    <nav class="actions">
+      <a class="btn ghost" href="./restore.html">Restore Host</a>
+      <button class="btn" id="cacheStatusBtn" type="button">فحص الحالة</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>اختر إصدار النظام (Select Your Firmware)</h2>
+      <p id="statusText">جاهز للعمل — اختر الإصدار المناسب لجهازك.</p>
+    </section>
+
+    <section class="grid" aria-label="إصدارات النظام">
+      <a class="card" href="./fw/505/index.html" data-fw="5.05">
+        <span class="tag">FW 5.05</span>
+        <strong>GoldHEN / Multi FW</strong>
+        <small>تشغيل الحزم الخاصة بإصدار 5.05</small>
+      </a>
+
+      <a class="card" href="./fw/672/index.html" data-fw="6.72">
+        <span class="tag">FW 6.72</span>
+        <strong>GoldHEN 6.72</strong>
+        <small>تشغيل الحزم الخاصة بإصدار 6.72</small>
+      </a>
+
+      <a class="card" href="./fw/900/index.html" data-fw="9.00">
+        <span class="tag">FW 9.00</span>
+        <strong>GoldHEN 9.00</strong>
+        <small>تشغيل الحزم الخاصة بإصدار 9.00</small>
+      </a>
+
+      <a class="card" href="./restore.html" data-fw="restore">
+        <span class="tag">إدارة</span>
+        <strong>Restore Host</strong>
+        <small>إعادة الضبط، المعلومات، والتبرعات</small>
+      </a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>معرض رائد — بغداد، باب الشرقي، عمارة الياسين، الطابق الثاني</div>
+    <div id="onlineBadge">الاتصال: جارٍ الفحص...</div>
+  </footer>
+
+  <script src="./assets/app.js"></script>
+</body>
+</html>
